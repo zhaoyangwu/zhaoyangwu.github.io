@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Cleaner — Junk &amp; Storage Cleanup for Android</title>
+<meta name="description" content="Smart Cleaner brings practical cleanup and storage tools together in one place. Scans run on your device. Nothing is deleted without your action.">
+<style>
+  :root {
+    --ink: #1f2430;
+    --muted: #5f6b7a;
+    --line: #e6e9f0;
+    --brand: #6C5CE7;
+    --brand-soft: #f3f0ff;
+    --bg: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+
+  /* hero */
+  header.hero {
+    background: linear-gradient(180deg, #faf9ff 0%, #ffffff 100%);
+    border-bottom: 1px solid var(--line);
+    padding: 72px 0 64px;
+    text-align: center;
+  }
+  .badge {
+    display: inline-block;
+    background: var(--brand-soft);
+    color: var(--brand);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .02em;
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin-bottom: 22px;
+  }
+  h1 {
+    font-size: 42px;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    margin: 0 0 16px;
+  }
+  .lede {
+    font-size: 18px;
+    color: var(--muted);
+    max-width: 620px;
+    margin: 0 auto 32px;
+  }
+  .cta {
+    display: inline-flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1px solid var(--line);
+    color: var(--ink);
+    background: #fff;
+    transition: border-color .15s, background .15s;
+  }
+  .btn:hover { border-color: #c9c1f5; background: var(--brand-soft); }
+  .btn.primary { background: var(--brand); border-color: var(--brand); color: #fff; }
+  .btn.primary:hover { background: #5b4bd6; border-color: #5b4bd6; }
+
+  /* sections */
+  section { padding: 64px 0; }
+  section + section { border-top: 1px solid var(--line); }
+  h2 {
+    font-size: 24px;
+    letter-spacing: -0.01em;
+    margin: 0 0 28px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+  .card {
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 22px 22px 20px;
+    background: #fff;
+  }
+  .card h3 {
+    font-size: 15.5px;
+    margin: 0 0 8px;
+    letter-spacing: -0.005em;
+  }
+  .card p {
+    margin: 0;
+    font-size: 14.5px;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .callout {
+    background: var(--brand-soft);
+    border-radius: 14px;
+    padding: 28px 28px;
+  }
+  .callout h2 { margin-bottom: 14px; }
+  .callout p { margin: 0 0 12px; font-size: 15.5px; }
+  .callout p:last-child { margin-bottom: 0; }
+
+  ul.plain { margin: 0; padding-left: 20px; }
+  ul.plain li { margin-bottom: 9px; font-size: 15px; color: var(--muted); }
+
+  .meta-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 32px;
+    font-size: 14.5px;
+  }
+  .meta-grid div span {
+    display: block;
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 3px;
+  }
+  code { font-size: 13px; background: #f4f5f8; padding: 2px 6px; border-radius: 4px; }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 36px 0 56px;
+    color: var(--muted);
+    font-size: 14px;
+    text-align: center;
+  }
+  footer a { color: var(--brand); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+
+  @media (max-width: 640px) {
+    header.hero { padding: 52px 0 44px; }
+    h1 { font-size: 31px; }
+    .lede { font-size: 16px; }
+    .grid, .meta-grid { grid-template-columns: 1fr; }
+    section { padding: 48px 0; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="badge">Android · Free to use</div>
+    <h1>Smart Cleaner</h1>
+    <p class="lede">Practical cleanup and storage tools in one place. Scan user-accessible storage, review the results, and choose what to remove — nothing is deleted without your action.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.smartclean.storage.junk.aicleaner">Get it on Google Play</a>
+      <a class="btn" href="privacy-policy.html">Privacy Policy</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>What's included</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Junk file cleaner</h3>
+        <p>Find temporary files, manageable cache files, and redundant APK packages in user-accessible shared storage.</p>
+      </div>
+      <div class="card">
+        <h3>Large file cleaner</h3>
+        <p>Review files that take up significant storage space, sorted so you can decide what to keep.</p>
+      </div>
+      <div class="card">
+        <h3>Video cleaner</h3>
+        <p>Review videos with file size, duration, thumbnail, and preview information where available.</p>
+      </div>
+      <div class="card">
+        <h3>Duplicate photo cleaner</h3>
+        <p>Lists possible duplicate photos for your review. Results are suggestions — you decide what to keep.</p>
+      </div>
+      <div class="card">
+        <h3>Screenshot cleaner</h3>
+        <p>Find screenshots you may no longer need and remove the ones you confirm.</p>
+      </div>
+      <div class="card">
+        <h3>App manager</h3>
+        <p>Review app storage, cache usage, last-used time, and data usage. Uninstalling always goes through Android's own confirmation screen.</p>
+      </div>
+      <div class="card">
+        <h3>Notification cleaner</h3>
+        <p>With Notification Access enabled, review and dismiss eligible active notifications in one place.</p>
+      </div>
+      <div class="card">
+        <h3>Storage overview &amp; tools</h3>
+        <p>Check used and available space, plus local notification shortcuts and a flashlight control on supported devices.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="callout">
+      <h2>Built to stay on your device</h2>
+      <p>Scanning, comparison, and cleanup information are processed on your phone. Smart Cleaner does not operate a server that stores your files, photos, videos, notifications, or installed-app list.</p>
+      <p>There is no account to create and no cloud library on our side. Your files, photos, videos, and notification text are never uploaded to us or to any advertising SDK.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>You stay in control</h2>
+    <ul class="plain">
+      <li>Access is requested only when a feature you choose needs it.</li>
+      <li>You can grant, decline, or skip any permission and keep using the features that don't need it.</li>
+      <li>File deletion and app removal always require your selection or confirmation.</li>
+      <li>Permissions can be revoked at any time in Android settings.</li>
+      <li>Cleanup results should be reviewed before deleting — file deletion may be permanent.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>App details</h2>
+    <div class="meta-grid">
+      <div><span>Developer</span>GenieLampApp</div>
+      <div><span>Package name</span><code>com.smartclean.storage.junk.aicleaner</code></div>
+      <div><span>Platform</span>Android 7.0 and up</div>
+      <div><span>Price</span>Free, supported by ads · optional ad-free subscription</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>© GenieLampApp · <a href="privacy-policy.html">Privacy Policy</a> · <a href="mailto:genielampapp@gmail.com">genielampapp@gmail.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
